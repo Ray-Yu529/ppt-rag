@@ -1,0 +1,17 @@
+_private/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+_synth_out/
+*.log
+.env
+
+# never publish source decks, derived text, questions, or results from the real corpus
+*.pptx
+*.ppt
+*.potx
+*.pdf
+STAGE0_INPUT.md
+results_public/*
+!results_public/.gitkeep
